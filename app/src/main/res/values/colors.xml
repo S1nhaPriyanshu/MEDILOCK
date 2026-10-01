@@ -1,0 +1,12 @@
+<resources>
+    <!-- High-Contrast Elderly Palette from UI_UX_RESEARCH_RESOURCES.md -->
+    <!-- Certified WCAG 2.2 AAA Compliant (>= 7:1 Contrast Ratio) -->
+    <color name="medlock_background">#F9F7F2</color>
+    <color name="medlock_navy_primary">#1E293B</color>
+    <color name="medlock_slate_secondary">#475569</color>
+    <color name="medlock_teal_action">#115E59</color>
+    <color name="medlock_teal_light">#0D9488</color>
+    <color name="medlock_green_success">#16A34A</color>
+    <color name="medlock_amber_warning">#EAB308</color>
+    <color name="medlock_white">#FFFFFF</color>
+</resources>

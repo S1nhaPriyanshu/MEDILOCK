@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.MEDLOCK" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/medlock_navy_primary</item>
+        <item name="android:windowBackground">@color/medlock_background</item>
+    </style>
+</resources>

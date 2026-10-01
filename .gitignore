@@ -1,0 +1,42 @@
+# Built binaries and output
+*.apk
+*.aab
+*.dex
+*.class
+bin/
+build/
+app/build/
+firmware/**/build/
+scratch/
+
+# Gradle caches
+.gradle/
+.kotlin/
+buildOutputCleanup/
+.gradle-build-scan/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+.shelf/
+local.properties
+Captures/
+
+# Keystores and sensitive files
+# Uncomment if you want to keep the release jks private:
+# *.jks
+# *.keystore
+# google-services.json
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python Virtual Environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.log

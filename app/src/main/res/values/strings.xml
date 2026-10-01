@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">MEDILOCK</string>
+    <string name="tagline">Smart Medication. Timely Reminders. Better Adherence.</string>
+    <string name="take_dose_now">TAKE DOSE NOW</string>
+    <string name="dose_acknowledged">Dose Acknowledged</string>
+    <string name="remind_later">Remind Later (10 min)</string>
+    <string name="compartment_label">Compartment %1$d</string>
+    <string name="channel_name">Medication Reminders</string>
+    <string name="channel_description">High-priority medication reminders and hardware notifications</string>
+</resources>

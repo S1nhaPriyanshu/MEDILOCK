@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="1.2"
+        android:scaleY="1.2"
+        android:translateX="-10.8"
+        android:translateY="-10.8">
+        <!-- Lock Shackle -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:pathData="M 44,46 V 38 A 10,10 0 0 1 64,38 V 46" />
+        <!-- Lock & Shield Body -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 37,46 C 35,46 34,47.5 34,50 L 34,68 C 34,75 54,82 54,82 C 54,82 74,75 74,68 L 74,50 C 74,47.5 73,46 71,46 Z" />
+        <!-- Medical Cross Emphasizing Healthcare Security -->
+        <path
+            android:fillColor="#115E59"
+            android:pathData="M 51,52 H 57 V 57 H 62 V 63 H 57 V 68 H 51 V 63 H 46 V 57 H 51 Z" />
+    </group>
+</vector>
