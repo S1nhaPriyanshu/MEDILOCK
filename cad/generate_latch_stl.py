@@ -195,7 +195,7 @@ def create_sg90_divider_bracket():
     return mesh
 
 if __name__ == "__main__":
-    out_dir = "/home/priyanshu/MY Files/MEDILOCK/cad"
+    out_dir = os.path.dirname(os.path.abspath(__file__))
     os.makedirs(out_dir, exist_ok=True)
     
     # 1. Servo Motor Latch Arm STL

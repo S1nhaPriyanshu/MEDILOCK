@@ -8,8 +8,8 @@
 
 | Artifact | File Path | File Size | Build Type | Target Architecture |
 | :--- | :--- | :--- | :--- | :--- |
-| **Debug APK** | [`app/build/outputs/apk/debug/app-debug.apk`](file:///home/priyanshu/Downloads/MEDLOCK/app/build/outputs/apk/debug/app-debug.apk) | 22 MB | Debug | Universal (`arm64-v8a`, `armeabi-v7a`, `x86_64`) |
-| **Release APK** | [`app/build/outputs/apk/release/app-release.apk`](file:///home/priyanshu/Downloads/MEDLOCK/app/build/outputs/apk/release/app-release.apk) | 15 MB | Release (Signed) | Universal (`arm64-v8a`, `armeabi-v7a`, `x86_64`) |
+| **Debug APK** | `app/build/outputs/apk/debug/app-debug.apk` | 22 MB | Debug | Universal (`arm64-v8a`, `armeabi-v7a`, `x86_64`) |
+| **Release APK** | `app/build/outputs/apk/release/app-release.apk` | 15 MB | Release (Signed) | Universal (`arm64-v8a`, `armeabi-v7a`, `x86_64`) |
 
 ### Technical Specifications
 - **Application Name**: MEDLOCK
@@ -79,7 +79,6 @@
 The entire automated test suite passed with **0 errors and 0 failures**:
 
 ```bash
-export JAVA_HOME=/home/priyanshu/.var/app/org.prismlauncher.PrismLauncher/data/PrismLauncher/java/java-runtime-delta
 ./gradlew testDebugUnitTest
 ```
 
@@ -102,10 +101,10 @@ Connect your Android device via USB with USB Debugging enabled, or start an emul
 
 ```bash
 # Sideload Debug APK
-adb install -r /home/priyanshu/Downloads/MEDLOCK/app/build/outputs/apk/debug/app-debug.apk
+adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 # Sideload Release APK
-adb install -r /home/priyanshu/Downloads/MEDLOCK/app/build/outputs/apk/release/app-release.apk
+adb install -r app/build/outputs/apk/release/app-release.apk
 ```
 
 ### 4.2 Installing Directly on Android Device
@@ -129,6 +128,6 @@ adb shell am start -n com.medlock/.MainActivity
 
 ## 5. Related Documentation Links
 
-- **[Master APK Creation & Runtime Lifecycle Guide](file:///home/priyanshu/Downloads/MEDLOCK/ANDROID_APK_DEVELOPMENT_GUIDE.md)**: Deep architectural guide on compilers, dexing, signing, Doze mode, and ART execution.
-- **[Automated Testing Strategy & Verification Guide](file:///home/priyanshu/Downloads/MEDLOCK/docs/testing.md)**: Formal testing pyramid and shared test doubles.
-- **[UI/UX Research & Elderly Accessibility Resources](file:///home/priyanshu/Downloads/MEDLOCK/UI_UX_RESEARCH_RESOURCES.md)**: WCAG 2.2 AAA contrast rules and 64dp+ touch target standards.
+- **[Master APK Creation & Runtime Lifecycle Guide](ANDROID_APK_DEVELOPMENT_GUIDE.md)**: Deep architectural guide on compilers, dexing, signing, Doze mode, and ART execution.
+- **[Automated Testing Strategy & Verification Guide](testing.md)**: Formal testing pyramid and shared test doubles.
+- **[UI/UX Research & Elderly Accessibility Resources](UI_UX_RESEARCH_RESOURCES.md)**: WCAG 2.2 AAA contrast rules and 64dp+ touch target standards.

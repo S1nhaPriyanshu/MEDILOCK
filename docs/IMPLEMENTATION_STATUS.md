@@ -12,7 +12,7 @@ MEDLOCK is an end-to-end IoT and Android companion application developed by **Te
 ## What Has Been Completed & Verified
 
 ### 1. Architectural Resolution & Workspace Consolidation
-- Consolidated all code, tests, schemas, firmware, and documentation under the active workspace `/home/priyanshu/Downloads/MEDLOCK`.
+- Consolidated all code, tests, schemas, firmware, and documentation under a single repository layout.
 - Resolved all previous compilation and architectural errors:
   - Fixed DAO type mismatch where `DoseEntity` was incorrectly passed to `MedicineDao`.
   - Created missing `DoseDao` with range queries, compliance calculations, and CRUD operations.

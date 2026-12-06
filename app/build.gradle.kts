@@ -24,20 +24,23 @@ android {
     }
 
     signingConfigs {
-        create("release") {
-            storeFile = file("${rootDir}/medlock-release.jks")
-            storePassword = "medlock123"
-            keyAlias = "medlock-key"
-            keyPassword = "medlock123"
-            enableV1Signing = true
-            enableV2Signing = true
+        val keystorePath = System.getenv("MEDILOCK_KEYSTORE_PATH")
+        if (!keystorePath.isNullOrBlank()) {
+            create("release") {
+                storeFile = file(keystorePath)
+                storePassword = System.getenv("MEDILOCK_KEYSTORE_PASSWORD") ?: ""
+                keyAlias = System.getenv("MEDILOCK_KEY_ALIAS") ?: ""
+                keyPassword = System.getenv("MEDILOCK_KEY_PASSWORD") ?: ""
+                enableV1Signing = true
+                enableV2Signing = true
+            }
         }
     }
 
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("release")
+            signingConfigs.findByName("release")?.let { signingConfig = it }
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"

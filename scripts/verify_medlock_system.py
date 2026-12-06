@@ -196,8 +196,9 @@ def test_database_and_usecase_logic():
 def test_hardware_firmware_commands():
     print_header("4. Verifying Hardware Protocols and Arduino/ESP8266 Firmware")
 
-    ino_uno_path = "/home/priyanshu/Downloads/MEDLOCK/firmware/arduino_medlock_controller/arduino_medlock_controller.ino"
-    ino_esp_path = "/home/priyanshu/Downloads/MEDLOCK/firmware/esp8266_wifi_bridge/esp8266_wifi_bridge.ino"
+    base_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+    ino_uno_path = os.path.join(base_dir, "firmware", "arduino_medlock_controller", "arduino_medlock_controller.ino")
+    ino_esp_path = os.path.join(base_dir, "firmware", "esp8266_wifi_bridge", "esp8266_wifi_bridge.ino")
 
     with open(ino_uno_path, "r") as f:
         uno_code = f.read()

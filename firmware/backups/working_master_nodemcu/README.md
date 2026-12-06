@@ -23,8 +23,8 @@
 # Ensure serial port permissions
 sudo chmod 666 /dev/ttyUSB0
 
-# Run the rollback script
-cd "/home/priyanshu/MY Files/MEDILOCK/firmware/backups/working_master_nodemcu"
+# Run the rollback script from this directory
+cd firmware/backups/working_master_nodemcu
 ./restore_working_firmware.sh
 ```
 Or directly via esptool:

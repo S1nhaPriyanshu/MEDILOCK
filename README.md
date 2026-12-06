@@ -1,5 +1,10 @@
 # MEDILOCK — Smart IoT Pill Box & Mobile Healthcare Ecosystem
 
+[![CI](https://github.com/S1nhaPriyanshu/MEDILOCK/actions/workflows/ci.yml/badge.svg)](https://github.com/S1nhaPriyanshu/MEDILOCK/actions/workflows/ci.yml)
+![Kotlin](https://img.shields.io/badge/Kotlin-2.0-c5a059?style=flat-square&logo=kotlin&logoColor=16130f)
+![Platform](https://img.shields.io/badge/Platform-Android_%2B_ESP8266_%2B_Arduino-7a1f1f?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-7d8f69?style=flat-square)
+
 <div align="center">
   <img src="Logo/logo2-clean.png" alt="MEDILOCK Logo" width="220"/>
   <p><b>Smart Medication. Timely Reminders. Better Adherence.</b></p>
@@ -23,7 +28,7 @@
 - **Exact Dose Scheduling**: Powered by `AlarmManager.setExactAndAllowWhileIdle(RTC_WAKEUP, ...)` and Android `NotificationChannel` with `IMPORTANCE_HIGH` heads-up alerts.
 - **Physical Box Mapping**: 4-compartment visualization showing pill name, dose amount, and physical box location (`Box #1` to `Box #4`).
 - **One-Touch Find Pill / Light Up Box**: Remotely flashes the physical compartment LED and sounds a gentle alert so elderly patients can easily find their medication.
-- **Offline-First Architecture**: Dual storage engine using **Room Database** (local caching & offline support) and **Firebase Firestore** (caregiver synchronization).
+- **Local-First Architecture:** Local storage via **Room Database** and `SharedPreferences`, paired with a `FirestoreSyncService` scaffold for future caregiver cloud sync (currently operates in local/offline prototype mode alongside demo PIN/biometric UI).
 - **Dynamic Adherence Analytics**: Visual compliance graphs, streaks, and per-medicine weekly reports.
 
 ### 2. ⚡ Embedded IoT Firmware (NodeMCU & Arduino Uno)
@@ -91,13 +96,13 @@ MEDILOCK/
 #### Build & Run:
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/MEDILOCK.git
+git clone https://github.com/S1nhaPriyanshu/MEDILOCK.git
 cd MEDILOCK
 
-# Build debug APK
+# Build debug APK (or set MEDILOCK_KEYSTORE_PATH / PASSWORD / ALIAS env vars for signed release)
 ./gradlew assembleDebug
 
-# Run automated tests
+# Run automated JVM unit tests
 ./gradlew testDebugUnitTest
 ```
 The compiled APK will be generated at:

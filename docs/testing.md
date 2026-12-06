@@ -46,7 +46,6 @@ Following Google Android Architecture Samples, testing avoids slow, fragile devi
 ### CLI Execution
 Run the full test suite using Gradle with OpenJDK 21 LTS:
 ```bash
-JAVA_HOME=/home/priyanshu/.var/app/org.prismlauncher.PrismLauncher/data/PrismLauncher/java/java-runtime-delta \
 ./gradlew testDebugUnitTest --info
 ```
 

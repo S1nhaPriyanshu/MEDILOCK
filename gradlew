@@ -118,10 +118,6 @@ CLASSPATH="\\\"\\\""
 
 
 # Determine the Java command to use to start the JVM.
-if [ -z "$JAVA_HOME" ] && [ -d "/home/priyanshu/.var/app/org.prismlauncher.PrismLauncher/data/PrismLauncher/java/java-runtime-delta" ] ; then
-    export JAVA_HOME="/home/priyanshu/.var/app/org.prismlauncher.PrismLauncher/data/PrismLauncher/java/java-runtime-delta"
-fi
-
 if [ -n "$JAVA_HOME" ] ; then
     if [ -x "$JAVA_HOME/jre/sh/java" ] ; then
         # IBM's JDK on AIX uses strange locations for the executables
